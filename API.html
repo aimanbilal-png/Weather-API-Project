@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Material Symbols -->
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<main class="main-container">
+
+    <!-- Search -->
+    <header class="input-container">
+
+        <input
+            class="city-input"
+            placeholder="Search City"
+            type="text"
+            id="cityInput"
+        >
+
+        <button class="search-btn" id="searchBtn">
+            <span class="material-symbols-outlined">
+                search
+            </span>
+        </button>
+
+    </header>
+
+
+    <!-- Loading -->
+    <div class="loading" id="loading">
+        Loading weather...
+    </div>
+
+
+    <!-- Error -->
+    <div class="error-message" id="errorMessage"></div>
+
+
+    <!-- Current Weather -->
+    <section class="weather-info" id="weatherInfo">
+
+        <div class="location">
+
+            <span class="material-symbols-outlined">
+                location_on
+            </span>
+
+            <h2 id="cityName">
+                Search for a city
+            </h2>
+
+        </div>
+
+
+        <div class="weather-main">
+
+            <div class="weather-icon" id="weatherIcon">
+                🌤️
+            </div>
+
+            <div>
+
+                <h1 id="temperature">
+                    --°C
+                </h1>
+
+                <p id="weatherDescription">
+                    Search a city to see weather
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Weather Details -->
+        <div class="weather-details">
+
+            <div class="detail-box">
+
+                <span class="material-symbols-outlined">
+                    humidity_mid
+                </span>
+
+                <div>
+
+                    <p>Humidity</p>
+
+                    <strong id="humidity">
+                        --%
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="detail-box">
+
+                <span class="material-symbols-outlined">
+                    air
+                </span>
+
+                <div>
+
+                    <p>Wind Speed</p>
+
+                    <strong id="windSpeed">
+                        -- km/h
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 3 Day Forecast -->
+        <section class="forecast-section">
+
+            <h3>3-Day Forecast</h3>
+
+            <div class="forecast-container">
+
+                <div class="forecast-card">
+
+                    <p class="forecast-day" id="day1">
+                        Day 1
+                    </p>
+
+                    <div class="forecast-icon" id="icon1">
+                        ☀️
+                    </div>
+
+                    <strong id="temp1">
+                        --°C
+                    </strong>
+
+                    <p id="condition1">
+                        --
+                    </p>
+
+                </div>
+
+
+                <div class="forecast-card">
+
+                    <p class="forecast-day" id="day2">
+                        Day 2
+                    </p>
+
+                    <div class="forecast-icon" id="icon2">
+                        ☁️
+                    </div>
+
+                    <strong id="temp2">
+                        --°C
+                    </strong>
+
+                    <p id="condition2">
+                        --
+                    </p>
+
+                </div>
+
+
+                <div class="forecast-card">
+
+                    <p class="forecast-day" id="day3">
+                        Day 3
+                    </p>
+
+                    <div class="forecast-icon" id="icon3">
+                        🌧️
+                    </div>
+
+                    <strong id="temp3">
+                        --°C
+                    </strong>
+
+                    <p id="condition3">
+                        --
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </section>
+
+</main>
+
+
+<script src="js"></script>
+
+</body>
+</html>
